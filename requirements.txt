@@ -1,0 +1,14 @@
+# Core numerical and web application dependencies
+numpy==2.5.5
+streamlit==1.68.0
+
+# Local document embedding and vector creation
+sentence-transformers==6.3.0
+
+# Ollama Python client for llama3 answer generation
+ollama==0.6.5
+
+# Supported document readers
+PyPDF2==3.0.1
+python-docx==1.2.0
+openpyxl==3.1.5
