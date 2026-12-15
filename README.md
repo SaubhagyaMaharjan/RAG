@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # RAG for Anything
 
 A local Streamlit Retrieval-Augmented Generation (RAG) application. Upload one supported document, build a temporary search index, and ask questions whose answers are generated from the uploaded document.
@@ -218,7 +217,5 @@ Run Streamlit with the project interpreter during development:
 ```powershell
 & ".\.venv\Scripts\python.exe" -m streamlit run rag.py
 ```
-=======
-# RAG
-Retrieval Augmented Generation for Any PDF
->>>>>>> origin/main
+#   R A G  
+ 
