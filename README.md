@@ -217,5 +217,3 @@ Run Streamlit with the project interpreter during development:
 ```powershell
 & ".\.venv\Scripts\python.exe" -m streamlit run rag.py
 ```
-#   R A G  
- 
