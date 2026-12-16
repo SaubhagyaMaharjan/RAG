@@ -177,7 +177,7 @@ Changing or clearing the upload resets the current vector database and topic. Re
 | `ingest.py`           | Splits text into chunks and creates the Pickle vector index                                          |
 | `pdf_to_text.py`      | Optional command-line PDF-to-text utility                                                            |
 | `requirements.txt`    | Pinned Python dependencies                                                                           |
-| `.rag_uploads/`       | Temporary per-session upload artifacts; not a source file                                            |
+| `.rag_uploads/`       | Temporary per-session upload artifacts; not a source file (Make folder self.)                                            |
 
 The first use of `all-MiniLM-L6-v2` may download model files through Sentence Transformers. Internet access may be required for that first model download.
 
